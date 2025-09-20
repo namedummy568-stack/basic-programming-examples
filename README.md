@@ -1,0 +1,1 @@
+This repository contains simple programming examples for educational purposes.
